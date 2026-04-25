@@ -1,0 +1,26 @@
+# Environment variables — never commit
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local notes / scratch files
+SCRATCH.md
+NOTES-LOCAL.md
+TODO-LOCAL.md
